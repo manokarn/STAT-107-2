@@ -1,6 +1,6 @@
 ---
-title: "README.Rmd"
-output: html_document
-date: "2026-03-16"
+# UCR Stat-107-Project-2
+# Due Date: March 19, 2026
+# Members: Aaron Garcia Carmen, Priscilla Sou, Seth Castorillo M, Venkata sai manogna Karnati.
 ---
 
