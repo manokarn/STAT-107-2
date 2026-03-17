@@ -1,5 +1,20 @@
 ---
 title: "Analysis"
-format: html
+author: "Aaron Garcia Carmen, Priscilla Sou, Seth Castorillo M, Venkata Sai Manogna Karnati"
+format:
+  html:
+    toc: true
+    embed-resources: true
 ---
 
+```{r}
+library(tidyverse)
+source("preprocessing.R")
+vgsales <- read_csv("vgsales.csv", show_col_types = FALSE)
+```
+
+# Explanatory Data Analysis
+
+```{r}
+
+```
