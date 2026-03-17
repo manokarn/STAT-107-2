@@ -4,7 +4,7 @@
 # and drops games where year/publisher is missing
 preprocess_data <- function(df) {
   df |>
-    mutate(Year = as.numeric(Year)) |>
+    suppressWarnings(mutate(Year = as.numeric(Year))) |>
     filter(!is.na(Year)) |>
     filter(Publisher != "N/A")
 }

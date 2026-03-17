@@ -7,14 +7,89 @@ format:
     embed-resources: true
 ---
 
+# Load Packages and Dataset
+
 ```{r}
 library(tidyverse)
 source("preprocessing.R")
-vgsales <- read_csv("vgsales.csv", show_col_types = FALSE)
+vgsales <- preprocess_data(read_csv("vgsales.csv", show_col_types = FALSE))
 ```
 
-# Explanatory Data Analysis
+# Summary Statistics
 
 ```{r}
-
+region_summary <- tibble(
+  Region = c("North America", "Europe", "Japan", "Other"),
+  Total = c(sum(vgsales$NA_Sales),
+            sum(vgsales$EU_Sales),
+            sum(vgsales$JP_Sales),
+            sum(vgsales$Other_Sales)),
+  Mean = c(mean(vgsales$NA_Sales),
+           mean(vgsales$EU_Sales),
+           mean(vgsales$JP_Sales),
+           mean(vgsales$Other_Sales)),
+  Median = c(median(vgsales$NA_Sales),
+             median(vgsales$EU_Sales),
+             median(vgsales$JP_Sales),
+             median(vgsales$Other_Sales)),
+)
+region_summary
 ```
+
+The summary statistics tells us the total sales, average sale of a game, and the middle sale of games for each region. The sales of the regions are skewed with the mean always being higher than the median for all regions.
+
+# Exploratory Data Analysis
+
+## Total Sales by Region Distribution
+
+```{r}
+region_summary |>
+  ggplot(aes(x = Region, y = Total, fill = Region)) +
+  geom_col() +
+  labs(title = "Total Video Game Sales by Region",
+       x = "Region", y = "Total Sales (millions)")
+```
+
+Using the visual bar plot, we can see that North America has the most total sales with Europe with the second highest sales and Japan with the third highest sales. The region categorized as Other is last with the lowest total sales.
+
+## Genre Sales by Region
+
+```{r}
+vgsales |>
+  group_by(Genre) |>
+  summarize(
+    `North America` = sum(NA_Sales),
+    Europe = sum(EU_Sales),
+    Japan = sum(JP_Sales),
+    Other = sum(Other_Sales)
+  ) |>
+  pivot_longer(-Genre, names_to = "Region", values_to = "Sales") |>
+  ggplot(aes(x = Genre, y = Sales, fill = Region)) +
+  geom_col() +
+  coord_flip() +
+  labs(title = "Genre Sales Breakdown by Region",
+       x = "Genre", y = "Total Sales (millions)")
+```
+
+Using the visual, we can see the top genres of each region:
+
+-   NA Top 3 Genres: Action, Sports, Shooter
+
+-   Europe Top 3 Genres: Action, Sports, Shooter
+
+-   JP Top 3 Genres: Role-playing, Action, Sports
+
+```{r}
+vgsales |>
+  group_by(Genre) |>
+  summarize(
+    NA_Total = sum(NA_Sales),
+    EU_Total = sum(EU_Sales),
+    JP_Total = sum(JP_Sales),
+    Other_Total = sum(Other_Sales)
+  ) |>
+  arrange(desc(JP_Total)) |>
+  head(12)
+```
+
+We get results similar to the previous visual, but with numbers with more accuracy. Action is the top-selling genre globally because it is a dominating genre in North America and Europe, which are the two largest markets. Role-Playing sells well in Japan but sells less globally because Japan is a smaller market in comparison to North America and Europe.
