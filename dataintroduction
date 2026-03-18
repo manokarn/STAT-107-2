@@ -1,3 +1,4 @@
+```{r}
 vgsales <- read.csv("vgsales.csv")
   clean_names()
 
@@ -32,3 +33,4 @@ variable_info <- tibble(
 )
 
 variable_info
+```
