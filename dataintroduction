@@ -1,18 +1,13 @@
 ```{r}
 vgsales <- read.csv("vgsales.csv")
   clean_names()
-
 dim(vgsales)
-
-names(vgsales)
 
 glimpse(vgsales)
 
 colSums(is.na(vgsales))
 
 summary(vgsales)
-
-skim(vgsales)
 
 variable_info <- tibble(
   variable = c("rank", "name", "platform", "year", "genre", "publisher",
@@ -34,3 +29,7 @@ variable_info <- tibble(
 
 variable_info
 ```
+# Our Group uses the vgsales.csv dataset from Zenodo, which contains information on 16598 video game records that sold over 100,000 copies
+across the world. Each video game is represented by an observation that includes the game's platform, title, genre, and year created.
+The dataset contains 11 variables, such as the ones listed above, as well as the number of sales in North America, Europe, Japan, other regions, and globally. 
+This dataset contains the necessary variables that allows us to analyze whether sales are affected by regional preferences. 
