@@ -1,0 +1,34 @@
+vgsales <- read.csv("vgsales.csv")
+  clean_names()
+
+dim(vgsales)
+
+names(vgsales)
+
+glimpse(vgsales)
+
+colSums(is.na(vgsales))
+
+summary(vgsales)
+
+skim(vgsales)
+
+variable_info <- tibble(
+  variable = c("rank", "name", "platform", "year", "genre", "publisher",
+               "na_sales", "eu_sales", "jp_sales", "other_sales", "global_sales"),
+  description = c(
+    "Ranking of game by sales",
+    "Title of video game",
+    "Gaming platform",
+    "Year of release",
+    "Genre of game",
+    "Company that published game",
+    "Sales in North America (millions)",
+    "Sales in Europe (millions)",
+    "Sales in Japan (millions)",
+    "Sales in other regions (millions)",
+    "Total global sales (millions)"
+  )
+)
+
+variable_info
