@@ -7,6 +7,20 @@ format:
     embed-resources: true
 ---
 
+# Research Question
+
+Do different regions prefer different video game genres, and does it affect the number of sales?
+
+# Introduction
+
+Video games have a global presence, yet sales is not uniform across markets. Different regions have a cultural differences, economic factors, and regional tastes that can influence which type of games resonates with players. Discovering these differences can help developers tailor their products to their market.
+
+We ask the question "Do different regions prefer different video game genres, and does it affect the number of sales?" To do this, we will analyze a data set from Zenodo that contains 16,598 video games, each of which sold over 100,000 copies worldwide. The data set includes variables such as the game’s name, release year, platform, genre, publisher, and sales figures for North America, Europe, Japan, and other regions.
+
+FILL HERE
+
+# Data Set
+
 # Load Packages and Dataset
 
 ```{r}
