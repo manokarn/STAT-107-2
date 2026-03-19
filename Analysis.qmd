@@ -158,6 +158,10 @@ From the results, the p value is \<2e-16, which means p value is less than 0.05 
 
 ## Chi squared testing Effect of region on popular game genre .
 
+H0:Video game genre preference is not different across region.
+
+HA:At least Video game genre preference is different across region.
+
 ```{r}
 genre_region_table <- vgsales |>
   group_by(Genre) |>
