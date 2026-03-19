@@ -116,25 +116,45 @@ These genre sales analysis suggests that video game preferences do vary amongst 
 
 # Hypothesis testing
 
+H0 : All genres have same mean sales.
+
+HA: At least one genre has different mean sales.
+
+## Anova testing of North America
+
 ```{r}
 anova_northamerica <- aov(NA_Sales ~ Genre, data = vgsales)
 summary(anova_northamerica)
 ```
+
+From the results, the p value is \<2e-16, which means p value is less than 0.05 at significance level of 0.05.So, we reject null hypothesis , suggesting that the mean sales differ across genre.
+
+## Anova testing of Europe
 
 ```{r}
 anova_europe <- aov(EU_Sales ~ Genre, data = vgsales)
 summary(anova_europe)
 ```
 
+From the results, the p value is \<2e-16, which means p value is less than 0.05 at significance level of 0.05.So, we reject null hypothesis , suggesting that the mean sales differ across genre.
+
+## Anova testing of Japan
+
 ```{r}
 anova_japan <- aov(JP_Sales ~ Genre, data = vgsales)
 summary(anova_japan)
 ```
 
+From the results, the p value is \<2e-16, which means p value is less than 0.05 at significance level of 0.05.So, we reject null hypothesis , suggesting that the mean sales differ across genre.
+
+## Anova testing of other countries
+
 ```{r}
 anova_other <- aov(Other_Sales ~ Genre, data = vgsales)
 summary(anova_other)
 ```
+
+From the results, the p value is \<2e-16, which means p value is less than 0.05 at significance level of 0.05.So, we reject null hypothesis , suggesting that the mean sales differ across genre.
 
 # Analysis Summary
 
