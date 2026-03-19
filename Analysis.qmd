@@ -156,6 +156,21 @@ summary(anova_other)
 
 From the results, the p value is \<2e-16, which means p value is less than 0.05 at significance level of 0.05.So, we reject null hypothesis , suggesting that the mean sales differ across genre.
 
+## Chi squared testing Effect of region on popular game genre .
+
+```{r}
+genre_region_table <- vgsales |>
+  group_by(Genre) |>
+  summarize(
+    NA_Total = sum(NA_Sales),
+    EU_Total = sum(EU_Sales),
+    JP_Total = sum(JP_Sales),
+    Other_Total = sum(Other_Sales)
+  ) |>
+   column_to_rownames("Genre")
+genre_region_table  
+```
+
 # Analysis Summary
 
 The introduction establishes that sales are not uniform across global markets and that cultural and regional differences may influence what kinds of games players buy. The summary statistics highlight a vast difference in total sales by region, as well as a difference in the mean and median of each region, implying certain games may be preferred heavily. Finally the total-sales-by-region graph and the genre-by-region analysis highlights regional differences in game genre preference. Taken together, we can assume that there exists a regional genre preference, and that the preferences do affect sales of games, with genre preference being strongest in larger markets.
