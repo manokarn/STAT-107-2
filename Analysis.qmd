@@ -19,6 +19,8 @@ We ask the question "Do different regions prefer different video game genres, an
 
 FILL HERE
 
+# Data Set
+
 # Load Packages and Dataset
 
 ```{r}
@@ -48,7 +50,9 @@ region_summary <- tibble(
 region_summary
 ```
 
-The summary statistics tells us the total sales, average sale of a game, and the middle sale of games for each region. The sales of the regions are skewed with the mean always being higher than the median for all regions.
+The summary statistics tells us the total sales, average sale of a game, and the middle sale of games for each region. The sales of the regions are skewed with the mean always being higher than the median for all regions.\
+\
+These summary statistics highlight a vast difference in the total volume of copies sold per game. North America tends to have a larger total and average sales, followed by Europe, then Japan. This is the first step in answering our research question, highlighting the fact region does play an important role in sales outcomes. A significant difference between the mean and the median can imply a there exists a small number of games with increased sales shifting the average. This could imply that in certain regions, certain "blockbuster" games exist, which may have differing genre types then regional genre preferences may have a direct effect on sales outcomes.
 
 # Exploratory Data Analysis
 
@@ -63,6 +67,8 @@ region_summary |>
 ```
 
 Using the visual bar plot, we can see that North America has the most total sales with Europe with the second highest sales and Japan with the third highest sales. The region categorized as Other is last with the lowest total sales.
+
+If certain genres are more popular in specific regions, this may help explain the differences in total sales.
 
 ## Genre Sales by Region
 
@@ -105,3 +111,9 @@ vgsales |>
 ```
 
 We get results similar to the previous visual, but with numbers with more accuracy. Action is the top-selling genre globally because it is a dominating genre in North America and Europe, which are the two largest markets. Role-Playing sells well in Japan but sells less globally because Japan is a smaller market in comparison to North America and Europe.
+
+These genre sales analysis suggests that video game preferences do vary amongst differing regions. North America and Europe sharing similar genre preferences, while Japan differs due to their preference for Role-Playing games. However as seen before North America and Europe represent larger markets, their preferences will contribute significantly to the sales of the game genres that they prefer.
+
+# Analysis Summary
+
+The introduction establishes that sales are not uniform across global markets and that cultural and regional differences may influence what kinds of games players buy. The summary statistics highlight a vast difference in total sales by region, as well as a difference in the mean and median of each region, implying certain games may be preferred heavily. Finally the total-sales-by-region graph and the genre-by-region analysis highlights regional differences in game genre preference. Taken together, we can assume that there exists a regional genre preference, and that the preferences do affect sales of games, with genre preference being strongest in larger markets.
