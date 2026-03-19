@@ -1,4 +1,7 @@
 '''{r}
+library(tidyverse)
+library(janitor)
+library(skimr)
 vgsales <- read.csv("vgsales.csv")
   clean_names()
 dim(vgsales)
