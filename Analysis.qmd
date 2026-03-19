@@ -111,3 +111,5 @@ vgsales |>
 ```
 
 We get results similar to the previous visual, but with numbers with more accuracy. Action is the top-selling genre globally because it is a dominating genre in North America and Europe, which are the two largest markets. Role-Playing sells well in Japan but sells less globally because Japan is a smaller market in comparison to North America and Europe.
+
+These genre sales analysis suggests that video game preferences do vary amongst differing regions. North America and Europe sharing similar genre preferences, while Japan differs due to their preference for Role-Playing games. However as seen before North America and Europe represent larger markets, their preferences will contribute significantly to the sales of the game genres that they prefer.
