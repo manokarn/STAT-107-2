@@ -68,6 +68,8 @@ region_summary |>
 
 Using the visual bar plot, we can see that North America has the most total sales with Europe with the second highest sales and Japan with the third highest sales. The region categorized as Other is last with the lowest total sales.
 
+If certain genres are more popular in specific regions, this may help explain the differences in total sales.
+
 ## Genre Sales by Region
 
 ```{r}
