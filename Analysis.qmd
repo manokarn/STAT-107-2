@@ -19,9 +19,7 @@ We ask the question "Do different regions prefer different video game genres, an
 
 FILL HERE
 
-
 # Data Set
-
 
 # Load Packages and Dataset
 
@@ -52,7 +50,9 @@ region_summary <- tibble(
 region_summary
 ```
 
-The summary statistics tells us the total sales, average sale of a game, and the middle sale of games for each region. The sales of the regions are skewed with the mean always being higher than the median for all regions.
+The summary statistics tells us the total sales, average sale of a game, and the middle sale of games for each region. The sales of the regions are skewed with the mean always being higher than the median for all regions.\
+\
+These summary statistics highlight a vast difference in the total volume of copies sold per game. North America tends to have a larger total and average sales, followed by Europe, then Japan. This is the first step in answering our research question, highlighting the fact region does play an important role in sales outcomes. A significant difference between the mean and the median can imply a there exists a small number of games with increased sales shifting the average. This could imply that in certain regions, certain "blockbuster" games exist, which may have differing genre types then regional genre preferences may have a direct effect on sales outcomes.
 
 # Exploratory Data Analysis
 
