@@ -171,7 +171,7 @@ genre_region_table <- vgsales |>
     JP_Total = sum(JP_Sales),
     Other_Total = sum(Other_Sales)
   ) |>
-   column_to_rownames("Genre")
+  column_to_rownames("Genre")
 genre_region_table  
 ```
 
