@@ -123,3 +123,5 @@ The introduction establishes that sales are not uniform across global markets an
 The analysis aims to answer the research question “Do different regions prefer different video game genres, and does it affect the number of sales?” .
 
 As per the results, it is suggested that there indeed is a pattern of regional preferences for video games genre and the impact of the preferences on global scales performance.Taken from the summary statistics,North America and Europe holds the place of 1 and 2 for having largest markets based on sales presents very similar preference of genre such as Shooter games, Sports and Action on top of the field.To utter contrast, country such as Japan presents role-playing games as top selling genre.
+
+The contrast between the preferred genre highlights the role of larger market's strong influence on global sales.As, even though role-playing games dominates the market in Japan, their global sales are lower compared to Action games as Japan carries a smaller share of total sales.This result shows that a genre's global sales are not only but determined by popularity and location of the popularity.
